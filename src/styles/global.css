@@ -62,6 +62,8 @@ h3 { font-size: 1.3rem; line-height: 1.2; font-weight: 700; }
 .certgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .certgrid li { background: var(--surface); padding: 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0; border-top: 3px solid var(--accent); }
 .certgrid p:not(.label):not(.tags) { font-size: 1.05rem; }
+.certlink { color: var(--fg); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+.certlink:hover { color: var(--accent); }
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .projects li { background: var(--surface); padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .projects p { font-size: 1.05rem; }
