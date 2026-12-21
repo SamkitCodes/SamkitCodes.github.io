@@ -1,7 +1,6 @@
 ---
-title: QuickCash
-order: 5
-summary: "An Android job-matching app built with test-driven development, with location-based search through Google Maps and payments through PayPal."
-stack: ["Java", "Firebase", "JUnit", "Mockito", "Espresso"]
-# link: https://github.com/SamkitCodes/your-repo
+title: "QuickCash"
+order: 3
+summary: "An Android app that matches people with short local jobs, built by a team with test-driven development. It has location-based job search through Google Maps and payments through PayPal, with unit, mock and UI tests."
+stack: ["Java", "Android", "Firebase", "JUnit", "Mockito", "Espresso"]
 ---
