@@ -13,5 +13,5 @@ Software developer in Halifax, Nova Scotia, with a Computer Science (Honours) de
 ## Contact
 
 - Email: samkitj00@gmail.com
-- LinkedIn: [linkedin.com/in/samkit-jain](https://www.linkedin.com/in/samkit-jain)
+- LinkedIn: [linkedin.com/in/samkit-jain-9109611b0/](https://www.linkedin.com/in/samkit-jain-9109611b0/)
 - GitHub: [github.com/SamkitCodes](https://github.com/SamkitCodes)
