@@ -64,7 +64,7 @@ h3 { font-size: 1.3rem; line-height: 1.2; font-weight: 700; }
 .certgrid p:not(.label):not(.tags) { font-size: 1.05rem; }
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .projects li { background: var(--surface); padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.projects p { font-size: 1.05rem; }
+.projects p:not(.tags) { font-size: 1.05rem; }
 .note { margin-top: 20px; color: var(--muted); font-size: 1.05rem; }
 
 .skills { display: grid; gap: 10px; margin: 0 0 10px; }
